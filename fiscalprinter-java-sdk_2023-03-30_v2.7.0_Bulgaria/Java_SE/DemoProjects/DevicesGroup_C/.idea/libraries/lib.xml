@@ -1,0 +1,15 @@
+<component name="libraryTable">
+  <library name="lib">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../Lib/commons-csv-1.6.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Lib/commons-io-2.6.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Lib/commons-lang3-3.9.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Lib/fiscalprinterSDK.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../Lib/jSerialComm-2.4.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/../../../Android/DemoProjects/fiscalprinterSDK/src/main/java" />
+    </SOURCES>
+  </library>
+</component>

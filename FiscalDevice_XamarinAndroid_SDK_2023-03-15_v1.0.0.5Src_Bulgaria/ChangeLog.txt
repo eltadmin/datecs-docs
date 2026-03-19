@@ -1,0 +1,43 @@
+15.03.2023 -- version 1.0.0.5
+Bug fixed with USB connection with printers without USB port.
+
+07.03.2023 -- version 1.0.0.4
+Added USB connection to the demo programs
+
+29.11.2022 -- version 1.0.0.3
+In function info_Get_CurrentReceiptStatus() changed result 
+parameter name "l" to "lastReceiptNum"
+
+17.11.2022 -- version 1.0.0.2
+Added info_Get_CurrentReceiptStatus()
+11.03.2021-- version 1.0.0.1
+Added support for bellow mantioned models with bluetooth modules:
+     ✔      FP-700
+     ✔      FP-800
+     ✔      FP-2000
+     ✔      FP-650
+     ✔      SK1-21F
+     ✔      SK1-31F
+     ✔      DP-05
+     ✔      DP-15
+     ✔      DP-25
+     ✔      DP-35
+     ✔      DP-150
+     ✔      WP-50
+     ✔      FMP-55X
+     ✔      FP-700X
+     ✔      DP-25X
+     ✔      DP-150X
+     ✔      DP-05C
+     ✔      WP-500X
+     ✔      WP-50X
+
+- Bugs fixed with communication.
+- Added more demo programs (in folder DEMOS) depending from devices!
+Demonstrate sales, reports, status bytes, Storno receipts. 
+Also demonstrate electronic journal reading, printing and reading structured information.
+
+18.12.2020-- version 1.0.0.0
+Initial version
+Supports FMP-10, FMP-350x under Android OS
+Developed with .NET (Xamarin Android)

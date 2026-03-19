@@ -1,0 +1,22 @@
+The SDK is developed with Xamarin Android to work under Android OS and supports devices 
+     ✔      FP-700
+     ✔      FP-800
+     ✔      FP-2000
+     ✔      FP-650
+     ✔      SK1-21F
+     ✔      SK1-31F
+     ✔      FMP-10	
+     ✔      DP-05
+     ✔      DP-15
+     ✔      DP-25
+     ✔      DP-35
+     ✔      DP-150
+     ✔      WP-50
+     ✔      FMP-55X
+     ✔      FMP-350X
+     ✔      FP-700X
+     ✔      DP-25X
+     ✔      DP-150X
+     ✔      DP-05C
+     ✔      WP-500X
+     ✔      WP-50X

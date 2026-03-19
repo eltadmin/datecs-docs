@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","url":"allpackages-index.html"},{"l":"com.datecs.fiscalprinter.SDK"},{"l":"com.datecs.fiscalprinter.SDK.model"},{"l":"com.datecs.fiscalprinter.SDK.model.BGR"},{"l":"com.datecs.fiscalprinter.SDK.model.UserLayerV1"},{"l":"com.datecs.fiscalprinter.SDK.model.UserLayerV2"},{"l":"com.datecs.util"}]

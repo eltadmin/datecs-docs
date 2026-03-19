@@ -1,0 +1,12 @@
+# Set all text files to auto-normalize (commit as LF, checkout according to OS)
+* text=auto
+
+# Force .cs files (C# source) to always use LF in repo (very common for .NET/Xamarin projects)
+*.cs text eol=lf
+
+# Also good for most text-like files in your project
+*.txt text eol=lf
+*.xml text eol=lf
+*.json text eol=lf
+*.csproj text eol=lf
+*.sln text eol=lf

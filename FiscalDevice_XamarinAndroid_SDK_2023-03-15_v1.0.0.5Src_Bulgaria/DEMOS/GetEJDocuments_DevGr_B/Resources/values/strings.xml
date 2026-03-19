@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">GetEJDocuments_DevGr_B</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    
+  <string-array name="dropdown_EJDocType">
+
+    <item>All documents</item>
+    <item>Fiscal receipts</item>
+    <item>Z-reports</item>
+    <item>Cash in/out</item>
+    <item>X-reports</item>
+    <item>Non - fiscal receipts</item>
+    <item>Invoices</item>
+    <item>STORNO fiscal receipts</item>
+    <item> STORNO invoices</item>
+  </string-array>
+  
+</resources>

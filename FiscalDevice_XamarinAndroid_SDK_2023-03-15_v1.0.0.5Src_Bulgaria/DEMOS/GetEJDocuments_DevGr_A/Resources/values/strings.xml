@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">GetEJDocuments_DevGr_A</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    
+  <string-array name="dropdown_EJDocType">
+
+    <item>All documents</item>
+    <item>Fiscal receipts</item>
+    <item>Paidout receipts</item>
+    <item>Cancelled (customer) receipts</item>
+    <item>Service receipts</item>
+    <item>Service deposit receipts</item>
+    <item>Service withdrawal receipts</item>
+    <item>Service receipts with 90-degree rotated printing</item>
+    <item> Service operation receipts</item>
+    <item>Reports (only date/time and receipt number information)</item>
+    <item>X-reports</item>
+    <item> Z-reports</item>
+  </string-array>
+</resources>

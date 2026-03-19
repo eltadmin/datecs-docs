@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AnalysisUIOptions">
+    <option name="SPLITTER_PROPORTION" value="0.32288137" />
+  </component>
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="JavaDemoV2:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutomaticModuleUnloader">
+    <loaded-modules>
+      <module name="JavaDemoV2" />
+    </loaded-modules>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4b4cf855-5ca2-4290-98e4-22c0fcefd6b3" name="Default" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/dictionaries" afterDir="true" />
+      <change afterPath="$PROJECT_DIR$/.idea/dictionaries/ddenkov.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$" beforeDir="true" afterPath="$PROJECT_DIR$" afterDir="true" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogCashInOut.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogCashInOut.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogCommands.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogCommands.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogCommands.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogCommands.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogDeviceStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogDeviceStatus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogHeaderFooter.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogHeaderFooter.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogHeaderFooter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogHeaderFooter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogLANSettings.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogLANSettings.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogPrintConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogPrintConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogStorno.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogStorno.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogStorno.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogStorno.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DialogVAT.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/DialogVAT.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/cmdEJStructInfo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/cmdEJStructInfo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/connectivity/SerialPrinterConnector.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/connectivity/SerialPrinterConnector.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CoverageDataManager">
+    <SUITE FILE_PATH="coverage/untitled245$Main.ic" NAME="Main Coverage Results" MODIFIED="1550669293974" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+  </component>
+  <component name="CoverageViewManager">
+    <option name="myElementSize" value="238" />
+  </component>
+  <component name="DefaultGradleProjectSettings">
+    <option name="isMigrated" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="1OXdYBQrvvySWElBd5GiRYAWTxn" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="Downloaded.Files.Path.Enabled" value="false" />
+    <property name="Repository.Attach.Annotations" value="false" />
+    <property name="Repository.Attach.JavaDocs" value="false" />
+    <property name="Repository.Attach.Sources" value="false" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="SearchEverywhereHistoryKey" value="pane&#9;PSI&#9;JAVA://javafx.scene.layout.Pane" />
+    <property name="UI_DESIGNER_EDITOR_MODE.PaletteManager.SHOW" value="true" />
+    <property name="UI_DESIGNER_EDITOR_MODE.PaletteManager.WIDTH" value="257" />
+    <property name="UI_DESIGNER_EDITOR_MODE.UIDesignerToolWindowManager.SHOW" value="true" />
+    <property name="UI_DESIGNER_EDITOR_MODE.UIDesignerToolWindowManager.WIDTH" value="286" />
+    <property name="com.android.tools.idea.instantapp.provision.ProvisionBeforeRunTaskProvider.myTimeStamp" value="1553260113702" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="project.structure.last.edited" value="Project" />
+    <property name="project.structure.proportion" value="0.15" />
+    <property name="project.structure.side.proportion" value="0.2" />
+    <property name="run.code.analysis.last.selected.profile" value="pProject Default" />
+    <property name="settings.editor.selected.configurable" value="configurable.group.tools" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="ffff" />
+      <recent name="" />
+      <recent name="ddd" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C\src\tools" />
+      <recent name="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C" />
+      <recent name="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C\src" />
+      <recent name="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\DatecsJavaSDK_Demo\JavaDemoV2\src" />
+      <recent name="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\DatecsJavaSDK_Demo\JavaDemoV2" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C\src\tools" />
+      <recent name="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C" />
+      <recent name="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C\out\production\DevicesGroup_C\com" />
+      <recent name="D:\ANDRO_TEST\109\DatecSDK_WindowsDemo\untitled245\src" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" show_console_on_std_err="true" show_console_on_std_out="true">
+      <output_file path="$PROJECT_DIR$/../../../../../../../../ddddd.log" />
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="DevicesGroup_C" />
+      <RunnerSettings RunnerId="Run" />
+      <ConfigurationWrapper RunnerId="Run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration" cleanupOnStartRun="true">
+    <configuration>C:\Users\ddenkov\AppData\Roaming\Subversion</configuration>
+    <supportedVersion>125</supportedVersion>
+  </component>
+  <component name="SvnFileUrlMappingImpl">
+    <option name="myMappingRoots">
+      <list>
+        <SvnCopyRootSimple>
+          <option name="myVcsRoot" value="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C" />
+          <option name="myCopyRoot" value="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C" />
+        </SvnCopyRootSimple>
+      </list>
+    </option>
+    <option name="myMoreRealMappingRoots">
+      <list>
+        <SvnCopyRootSimple>
+          <option name="myVcsRoot" value="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C" />
+          <option name="myCopyRoot" value="D:\SOFTWARE_DEPARTMENT\PROJECTS\Bulgaria\ANDROID\Install\Java_SE\DemoProjects\DevicesGroup_C" />
+        </SvnCopyRootSimple>
+      </list>
+    </option>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4b4cf855-5ca2-4290-98e4-22c0fcefd6b3" name="Default" comment="" />
+      <created>1550648403954</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1550648403954</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="LAST_COMMIT_MESSAGE" value="" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="440" y="94" key="#Project_Structure" timestamp="1590057921247">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="440" y="94" key="#Project_Structure/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590057921247" />
+    <state x="765" y="226" key="#com.intellij.ide.util.MemberChooser" timestamp="1590650320104">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="765" y="226" key="#com.intellij.ide.util.MemberChooser/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650320104" />
+    <state x="369" y="276" key="#com.intellij.ide.util.TreeClassChooserDialog" timestamp="1586460513808">
+      <screen x="0" y="0" width="1280" height="984" />
+    </state>
+    <state x="369" y="276" key="#com.intellij.ide.util.TreeClassChooserDialog/0.0.1280.984@0.0.1280.984" timestamp="1586460513808" />
+    <state x="2093" y="0" key="#com.intellij.refactoring.rename.AutomaticRenamingDialog" timestamp="1582550467433">
+      <screen x="1920" y="0" width="1920" height="1040" />
+    </state>
+    <state x="2093" y="0" key="#com.intellij.refactoring.rename.AutomaticRenamingDialog/1920.0.1920.1040/0.0.1920.1040@1920.0.1920.1040" timestamp="1582550467433" />
+    <state x="741" y="325" key="#com.intellij.uiDesigner.palette.ComponentItemDialog" timestamp="1586430837879">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="514" y="379" key="#com.intellij.uiDesigner.palette.ComponentItemDialog.OneOff" timestamp="1586460515807">
+      <screen x="0" y="0" width="1280" height="984" />
+    </state>
+    <state x="514" y="379" key="#com.intellij.uiDesigner.palette.ComponentItemDialog.OneOff/0.0.1280.984@0.0.1280.984" timestamp="1586460515807" />
+    <state x="741" y="325" key="#com.intellij.uiDesigner.palette.ComponentItemDialog/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1586430837879" />
+    <state x="387" y="347" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1" timestamp="1590501601885">
+      <screen x="0" y="0" width="1280" height="984" />
+    </state>
+    <state x="387" y="347" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1/0.0.1280.984@0.0.1280.984" timestamp="1590501601885" />
+    <state x="493" y="261" key="FileChooserDialogImpl" timestamp="1590497073747">
+      <screen x="0" y="0" width="1280" height="984" />
+    </state>
+    <state x="493" y="261" key="FileChooserDialogImpl/0.0.1280.984@0.0.1280.984" timestamp="1590497073747" />
+    <state x="740" y="276" key="FileChooserDialogImpl/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590056896476" />
+    <state x="2660" y="276" key="FileChooserDialogImpl/1920.0.1920.1040/0.0.1920.1040@1920.0.1920.1040" timestamp="1586422086060" />
+    <state width="1876" height="341" key="GridCell.Tab.0.bottom" timestamp="1590650954179">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1236" height="756" key="GridCell.Tab.0.bottom/0.0.1280.984@0.0.1280.984" timestamp="1590501605656" />
+    <state width="1876" height="341" key="GridCell.Tab.0.bottom/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650954179" />
+    <state width="1876" height="341" key="GridCell.Tab.0.center" timestamp="1590650954179">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1236" height="756" key="GridCell.Tab.0.center/0.0.1280.984@0.0.1280.984" timestamp="1590501605656" />
+    <state width="1876" height="341" key="GridCell.Tab.0.center/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650954179" />
+    <state width="1876" height="341" key="GridCell.Tab.0.left" timestamp="1590650954179">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1236" height="756" key="GridCell.Tab.0.left/0.0.1280.984@0.0.1280.984" timestamp="1590501605656" />
+    <state width="1876" height="341" key="GridCell.Tab.0.left/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650954179" />
+    <state width="1876" height="341" key="GridCell.Tab.0.right" timestamp="1590650954179">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1236" height="756" key="GridCell.Tab.0.right/0.0.1280.984@0.0.1280.984" timestamp="1590501605656" />
+    <state width="1876" height="341" key="GridCell.Tab.0.right/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650954179" />
+    <state width="1876" height="341" key="GridCell.Tab.1.bottom" timestamp="1590650954180">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1236" height="756" key="GridCell.Tab.1.bottom/0.0.1280.984@0.0.1280.984" timestamp="1590501605657" />
+    <state width="1876" height="341" key="GridCell.Tab.1.bottom/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650954180" />
+    <state width="1876" height="341" key="GridCell.Tab.1.center" timestamp="1590650954179">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1236" height="756" key="GridCell.Tab.1.center/0.0.1280.984@0.0.1280.984" timestamp="1590501605657" />
+    <state width="1876" height="341" key="GridCell.Tab.1.center/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650954179" />
+    <state width="1876" height="341" key="GridCell.Tab.1.left" timestamp="1590650954179">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1236" height="756" key="GridCell.Tab.1.left/0.0.1280.984@0.0.1280.984" timestamp="1590501605656" />
+    <state width="1876" height="341" key="GridCell.Tab.1.left/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650954179" />
+    <state width="1876" height="341" key="GridCell.Tab.1.right" timestamp="1590650954179">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1236" height="756" key="GridCell.Tab.1.right/0.0.1280.984@0.0.1280.984" timestamp="1590501605657" />
+    <state width="1876" height="341" key="GridCell.Tab.1.right/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650954179" />
+    <state width="498" height="446" key="SwitcherDM" timestamp="1586330041877">
+      <screen x="0" y="0" width="1280" height="984" />
+    </state>
+    <state width="498" height="446" key="SwitcherDM/0.0.1280.984@0.0.1280.984" timestamp="1586330041877" />
+    <state x="730" y="400" key="com.intellij.uiDesigner.propertyInspector.editors.string.StringEditorDialog" timestamp="1590650301455">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="730" y="400" key="com.intellij.uiDesigner.propertyInspector.editors.string.StringEditorDialog/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1590650301455" />
+    <state x="656" y="252" width="607" height="536" key="find.popup" timestamp="1582724752588">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="656" y="252" width="607" height="536" key="find.popup/1920.0.1920.1040/0.0.1920.1040@0.0.1920.1040" timestamp="1582724752588" />
+    <state x="2576" y="252" width="838" height="778" key="find.popup/1920.0.1920.1040/0.0.1920.1040@1920.0.1920.1040" timestamp="1582560231189" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>jar://$PROJECT_DIR$/../../../DatecsFiscalPrinterSDK_Demo/fiscalprinterSDK/export/libs/fiscalprinterSDK.jar!/com/datecs/fiscalprinter/SDK/model/UserLayerV2/cmdConfig.class</url>
+          <line>645</line>
+          <option name="timeStamp" value="57" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>jar://$PROJECT_DIR$/../../fiscalprinterSDK.jar!/com/datecs/fiscalprinter/SDK/model/UserLayerV2/cmdConfig.class</url>
+          <option name="timeStamp" value="66" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/DialogLANSettings.java</url>
+          <line>82</line>
+          <option name="timeStamp" value="67" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/../../../Android/DemoProjects/fiscalprinterSDK/src/main/java/com/datecs/fiscalprinter/SDK/model/BGR/WP500X_BGR.java</url>
+          <line>4594</line>
+          <option name="timeStamp" value="68" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/MainForm.java</url>
+          <line>149</line>
+          <option name="timeStamp" value="72" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="antWorkspaceConfiguration">
+    <option name="IS_AUTOSCROLL_TO_SOURCE" value="false" />
+    <option name="FILTER_TARGETS" value="false" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/DevicesGroup_C$Main.ic" NAME="Main Coverage Results" MODIFIED="1579072812843" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+    <SUITE FILE_PATH="coverage/JavaDemoV2$Main.ic" NAME="Main Coverage Results" MODIFIED="1560503614877" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+  </component>
+  <component name="debuggerHistoryManager">
+    <expressions id="evaluateExpression">
+      <expression>
+        <expression-string>queue</expression-string>
+        <language-id>JAVA</language-id>
+        <evaluation-mode>EXPRESSION</evaluation-mode>
+      </expression>
+    </expressions>
+  </component>
+  <component name="mavenExecuteGoalHistory">
+    <option value="" />
+  </component>
+</project>
